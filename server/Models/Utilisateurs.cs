@@ -8,7 +8,7 @@ namespace TatooDom.Api.Models
         public string Nom { get; set; } = "";   
         public string Prenom{ get; set; } = "";
         public string Email { get; set; } = "";
-        public DateTime DateEnregistrement { get; set; } = DateTime.Now;
+        public DateTime DateEnregistrement { get; set; }
 
         public string IdIdentity { get; set; } = "";
         public IdentityUser CompteIdentity { get; set; } = null!;
