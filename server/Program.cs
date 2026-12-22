@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using TattooDom.Api.Data;
+using TatooDom.Api.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
