@@ -1,8 +1,8 @@
 import { api } from "./api";
 
-export async function login(email: string, password: string): Promise<boolean> {
+export async function login(emailSaisi: string, passwordSaisi: string): Promise<boolean> {
   try {
-    await api.post("/auth/login", { email: email, password: password });
+    await api.post("/auth/login", { email: emailSaisi, password: passwordSaisi });
     return true;
   } catch {
     return false;
